@@ -1,7 +1,5 @@
 # GEGL_GIMP_PLUGIN_xyzmultiply
 
-# GEGL_GIMP_PLUGIN_rgb-domain-grayscale
-
 ![xyzmultiply](assets/xyzmultiply.png "xyzmultiply")
 
 ## English
